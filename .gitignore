@@ -1,0 +1,45 @@
+# 外部工具二进制（安装包已内置，不入库）
+Tools/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# GUI 专用虚拟环境（PyWinRT 依赖，体积大且可重建）
+GUI/.venv/
+
+# Rust 构建产物
+Rust/target/
+
+# C# / WinUI 构建产物
+GUI/bin/
+GUI/obj/
+
+# GUI 的本地状态（运行期产物，全部可重建；不含任何源码）
+GUI/.runtime/
+GUI/.config/
+GUI/.pkgcache/
+GUI/shots/
+GUI/.tmpbuild/
+GUI/tools/_pkgcache/
+
+# IDE / 编辑器
+.vs/
+.vscode/
+.idea/
+
+# 开发笔记（本地上下文，非公开内容）
+.agents/
+
+# OS / 临时文件
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.log
+.env
